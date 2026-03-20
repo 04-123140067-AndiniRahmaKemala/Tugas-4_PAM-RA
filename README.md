@@ -4,26 +4,16 @@ Aplikasi profil pribadi yang modern, lucu (*cute*), dan interaktif, dikembangkan
 
 📝 Deskripsi Tugas
 Proyek ini dikembangkan berdasarkan instruksi tugas untuk mengembangkan Profile App dengan kriteria berikut:
-1.
-Implementasi MVVM Pattern:
-◦
-Pembuatan ProfileViewModel yang memanfaatkan StateFlow untuk manajemen state yang reaktif.
-◦
-Penggunaan data class ProfileUiState untuk menampung status data UI secara terpusat.
-2.
-Fitur Edit Profile:
-◦
-Form interaktif untuk mengubah Nama dan Bio.
-◦
-Implementasi State Hoisting pada TextField untuk pengelolaan input yang efisien.
-◦
-Tombol Save yang terhubung langsung untuk memperbarui data di dalam ViewModel.
-3.
-Fitur Dark Mode Toggle:
-◦
-Penggunaan komponen Switch untuk berpindah antara tema terang dan gelap.
-◦
-Status tema disimpan dan dikelola sepenuhnya di dalam ViewModel.
+1. **Implementasi MVVM Pattern:
+◦**Pembuatan ProfileViewModel yang memanfaatkan StateFlow untuk manajemen state yang reaktif.
+◦**Penggunaan data class ProfileUiState untuk menampung status data UI secara terpusat.
+2. **Fitur Edit Profile:
+◦ **Form interaktif untuk mengubah Nama dan Bio.
+◦ **Implementasi State Hoisting pada TextField untuk pengelolaan input yang efisien.
+◦ **Tombol Save yang terhubung langsung untuk memperbarui data di dalam ViewModel.
+3. **Fitur Dark Mode Toggle:
+◦**Penggunaan komponen Switch untuk berpindah antara tema terang dan gelap.
+◦**Status tema disimpan dan dikelola sepenuhnya di dalam ViewModel.
 
 ## ✨ Fitur Utama
 1. **Modern & Cute UI**: Desain antarmuka menggunakan palet warna pastel (Pink, Lavender, Soft Blue) dengan sudut membulat (*extra rounded*) untuk kesan yang bersahabat.
