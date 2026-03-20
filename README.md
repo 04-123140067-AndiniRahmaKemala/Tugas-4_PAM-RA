@@ -17,7 +17,10 @@ Aplikasi profil pribadi yang modern, lucu (*cute*), dan interaktif, dikembangkan
 
 | Profile View | Edit & Dark Mode | Skills Section |
 | :---: | :---: | :---: |
-| [ Tempat Kosong SS Profile ] | [ Tempat Kosong SS Edit ] | [ Tempat Kosong SS Skills ] |
+| [ <img width="320" height="711" alt="Screenshot 2026-03-20 225747" src="https://github.com/user-attachments/assets/d09998ca-d5b7-4f78-b67f-663a3dde8fe3" />
+ ] | [ <img width="312" height="720" alt="Screenshot 2026-03-20 225849" src="https://github.com/user-attachments/assets/3ca46a5e-67bf-43ca-aa21-b7e989147b87" />
+ ] | [ <img width="310" height="708" alt="Screenshot 2026-03-20 225904" src="https://github.com/user-attachments/assets/f03a0745-f1d1-43c2-b764-105384119956" />
+] |
 
 ## 🛠️ Teknologi yang Digunakan
 - **Kotlin Multiplatform (KMP)**
